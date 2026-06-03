@@ -1,0 +1,51 @@
+﻿@page "/weather"
+
+<h1>Weather Search</h1>
+
+<input @bind="cityName" placeholder="Enter city name" />
+
+<button @onclick="SearchWeather">
+    Search
+</button>
+
+@if (!string.IsNullOrEmpty(errorMessage))
+{
+    <p style="color:red">@errorMessage</p>
+}
+
+@if (weather != null)
+{
+    <h3>@weather.City</h3>
+    <p>Temperature: @weather.Temperature °C</p>
+    <p>Condition: @weather.Description</p>
+
+    <img src="@weather.IconUrl" />
+}
+
+@code {
+    private string cityName = "";
+    private string errorMessage = "";
+    private WeatherData? weather;
+
+    private async Task SearchWeather()
+    {
+        errorMessage = "";
+
+        try
+        {
+            // Call WeatherService here
+        }
+        catch
+        {
+            errorMessage = "Unable to retrieve weather data.";
+        }
+    }
+
+    public class WeatherData
+    {
+        public string City { get; set; } = "";
+        public double Temperature { get; set; }
+        public string Description { get; set; } = "";
+        public string IconUrl { get; set; } = "";
+    }
+}

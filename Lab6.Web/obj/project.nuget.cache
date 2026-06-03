@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "2VCHa6qrR50=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\raibi\\RiderProjects\\Lab6\\Lab6.Web\\Lab6.Web.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\raibi\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.5\\microsoft.aspnetcore.app.internal.assets.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

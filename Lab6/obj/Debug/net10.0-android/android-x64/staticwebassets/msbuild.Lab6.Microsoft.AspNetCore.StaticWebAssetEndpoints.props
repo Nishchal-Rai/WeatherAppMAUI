@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="Lab6.styles.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Lab6.styles.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-1\u002BplQvWNRjoSVUX0Mhmill96nJsPsoRcyd4MVn9BtA0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"73"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00221\u002BplQvWNRjoSVUX0Mhmill96nJsPsoRcyd4MVn9BtA0=\u0022"},{"Name":"Last-Modified","Value":"Mon, 01 Jun 2026 15:37:33 GMT"},{"Name":"Link","Value":"\u003C_content/Lab6.Shared/Lab6.Shared.ry05pn9m4y.bundle.scp.css\u003E; rel=\u0022preload\u0022; as=\u0022style\u0022"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="Lab6.zhd26xdmij.styles.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Lab6.styles.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"zhd26xdmij"},{"Name":"integrity","Value":"sha256-1\u002BplQvWNRjoSVUX0Mhmill96nJsPsoRcyd4MVn9BtA0="},{"Name":"label","Value":"Lab6.styles.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"73"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00221\u002BplQvWNRjoSVUX0Mhmill96nJsPsoRcyd4MVn9BtA0=\u0022"},{"Name":"Last-Modified","Value":"Mon, 01 Jun 2026 15:37:33 GMT"},{"Name":"Link","Value":"\u003C_content/Lab6.Shared/Lab6.Shared.ry05pn9m4y.bundle.scp.css\u003E; rel=\u0022preload\u0022; as=\u0022style\u0022"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64f82443e7a74dd79d" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Lab6.MainActivity, Lab6">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64f82443e7a74dd79d" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Lab6.MainApplication, Lab6" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Lab6" module-name="Lab6.dll">
+    <type assembly-qualified-name="Lab6.MainActivity, Lab6, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="lab6.MainActivity" java-key="crc64f82443e7a74dd79d.MainActivity" managed-key="Lab6.MainActivity" partial-assembly-qualified-name="Lab6.MainActivity, Lab6" />
+    <type assembly-qualified-name="Lab6.MainApplication, Lab6, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="lab6.MainApplication" java-key="crc64f82443e7a74dd79d.MainApplication" managed-key="Lab6.MainApplication" partial-assembly-qualified-name="Lab6.MainApplication, Lab6" />
+  </acw-types>
+</api>
