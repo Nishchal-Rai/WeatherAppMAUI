@@ -16,7 +16,8 @@ namespace Lab6.Shared.Services
         // ⚠️  Replace with your OpenWeatherMap API key from https://openweathermap.org/api
         // For production, store this in a secrets manager or environment variable.
         private const string ApiKey = "";
-        private const string BaseUrl = "https://api.openweathermap.org/data/2.5";
+        private const string BaseUrl = "https://api.openweathermap:" +
+                                       ".org/data/2.5";
 
         public WeatherService(HttpClient httpClient)
         {
